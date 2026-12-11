@@ -1,7 +1,7 @@
 const byteSize = (str) => {
   // write your code here
 	if(str==='')return 0;
-return Buffer.byteLength(str);
+return new Blob([str]).size;
 };
 
 // Do not change the code below
